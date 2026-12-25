@@ -1,0 +1,26 @@
+[project]
+name = "lotofacil-android"
+version = "0.1.0"
+description = "Gerador e conferidor móvel de jogos da Lotofácil"
+requires-python = ">=3.10"
+dependencies = ["flet>=0.80.0"]
+
+[project.optional-dependencies]
+dev = ["flet[cli]>=0.80.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["app", "main", "gerar_jogos_lotofacil"]
+
+[tool.flet]
+org = "dev.augusto_silva"
+product = "Lotofácil"
+company = "augusto_silva.dev"
+copyright = "Copyright © 2026 augusto_silva.dev"
+build_number = 42
+
+[tool.flet.app]
+path = "."
